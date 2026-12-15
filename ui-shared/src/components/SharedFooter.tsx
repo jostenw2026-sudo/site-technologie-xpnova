@@ -47,7 +47,7 @@ export const SharedFooter: React.FC<SharedFooterProps> = ({
   },
   divisions = [],
   legal = {
-    mention: '© XP-NOVA SARL — Bureau d\'Ingénierie Conseil',
+    mention: '© XP-NOVA SARL — Société d\'Ingénierie-Conseil',
     mentionsLegales: '/mentions-legales',
     confidentialite: '/confidentialite',
   },
