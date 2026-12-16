@@ -3,7 +3,8 @@ import { URL_SITES } from "@/lib/sites";
 /**
  * AGROBOUSSOLE — produit d'appel du groupe, mis en évidence sur les cinq sites
  * (décision DG du 20/10/2026, option A) : bouton dans la barre du groupe et
- * encadré en tête du pied de page. Textes repris de la page AGROBOUSSOLE
+ * encadré en tête du pied de page. Depuis le 16/12/2026, le bouton de la barre du groupe est
+ * « Soumettre mon projet » (components/BoutonProjet.tsx) ; l'encadré du pied de page reste. Textes repris de la page AGROBOUSSOLE
  * d'AGROVITA (/ressources/agroboussole), sans formulation nouvelle.
  * Champ couvert (décision Q9 du DG, 22/10/2026) : sur les sites hors AGROVITA, le
  * bouton et l'encadré disent pour quels projets l'outil est fait. Dans la barre du
@@ -19,31 +20,6 @@ export const CHAMP_AGROBOUSSOLE = {
   fr: "pour les projets agricoles, d'élevage et agro-industriels",
   en: "for farming, livestock and agri-business projects",
 } as const;
-
-/** Bouton de la barre du groupe. `grand` : version du menu déroulant mobile. */
-export function BoutonAgroboussole({ en = false, grand = false }: { en?: boolean; grand?: boolean }) {
-  const complet = en ? "AGROBOUSSOLE · free mini-assessment" : "AGROBOUSSOLE · mini-évaluation gratuite";
-  const champ = en ? CHAMP_AGROBOUSSOLE.en : CHAMP_AGROBOUSSOLE.fr;
-  if (grand) {
-    return (
-      <a href={lien(en)} className="flex flex-col rounded-md bg-[#D4A017] px-3.5 py-2.5 text-sm font-extrabold text-[#0D1F5C] no-underline hover:no-underline hover:bg-[#E9C25A]">
-        <span>{complet}</span>
-        <span className="text-xs font-semibold">{champ}</span>
-      </a>
-    );
-  }
-  return (
-    <a
-      href={lien(en)}
-      className="hidden md:inline-flex items-center rounded-md bg-[#D4A017] px-3 py-1 text-[0.8125rem] font-extrabold text-[#0D1F5C] no-underline hover:no-underline hover:bg-[#E9C25A] whitespace-nowrap"
-      aria-label={`${complet}, ${champ}`}
-      title={`${complet}, ${champ}`}
-    >
-      <span className="xl:hidden">AGROBOUSSOLE</span>
-      <span className="hidden xl:inline">{complet}</span>
-    </a>
-  );
-}
 
 /** Encadré en tête du pied de page. */
 export function EncartAgroboussole({ en = false }: { en?: boolean }) {

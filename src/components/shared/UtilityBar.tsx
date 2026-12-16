@@ -5,7 +5,7 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { pageEquivalente, type Paire } from '@/lib/pages-miroir';
 import { URL_SITES } from "@/lib/sites";
-import { BoutonAgroboussole } from "@/components/AppelAgroboussole";
+import { BoutonProjet } from "@/components/BoutonProjet";
 
 export interface Division {
   key: string;
@@ -39,6 +39,7 @@ export interface UtilityBarProps {
  *   est un badge non cliquable (aria-current) à anneau blanc.
  * - Sous 768 px : une seule ligne, les badges passent dans « Nos divisions ▾ ».
  * - Collante avec la navigation, dans un même bloc (demande du DG, 20/10/2026) ; une seule ligne en mobile.
+ * - « Soumettre mon projet » à la place d'AGROBOUSSOLE, toujours visible (décision du DG du 16/12/2026).
  */
 export const UtilityBar: React.FC<UtilityBarProps> = ({
   divisions,
@@ -77,25 +78,24 @@ export const UtilityBar: React.FC<UtilityBarProps> = ({
 
   return (
     <div className={`bg-[#0D1F5C] text-white text-[13px] ${className}`}>
-      <div className="max-w-6xl mx-auto flex items-center gap-3 min-h-10 px-6">
-        <a href={siteUrl} className="rounded px-2 py-0.5 font-extrabold tracking-wide text-white no-underline hover:no-underline" aria-label={fr ? 'XP-NOVA — site principal' : 'XP-NOVA — main website'}>
+      <div className="max-w-6xl mx-auto flex items-center gap-2 min-h-10 px-3 max-[359px]:flex-wrap max-[359px]:py-1 min-[640px]:gap-3 min-[640px]:px-6">
+        <a href={siteUrl} className="shrink-0 rounded px-1 py-0.5 font-extrabold min-[640px]:px-2 tracking-wide text-white no-underline hover:no-underline" aria-label={fr ? 'XP-NOVA — site principal' : 'XP-NOVA — main website'}>
           XP-NOVA
         </a>
         <nav className="flex items-center gap-2" aria-label={fr ? 'Sites des divisions' : 'Division websites'}>
           <span className="hidden md:inline font-semibold">{libelleDivisions}</span>
           <span className="hidden md:flex flex-wrap items-center gap-1.5">{divisions.map((d) => badge(d))}</span>
           <details className="relative md:hidden">
-            <summary className="flex min-h-10 cursor-pointer list-none items-center gap-1 font-bold [&::-webkit-details-marker]:hidden">
+            <summary className="flex min-h-10 cursor-pointer list-none items-center gap-1 whitespace-nowrap font-bold [&::-webkit-details-marker]:hidden">
               {libelleDivisions} <span aria-hidden>▾</span>
             </summary>
             <div className="absolute left-0 top-full z-[60] grid min-w-[230px] gap-2 rounded-b-md bg-[#0D1F5C] p-3 shadow-lg">
               {divisions.map((d) => badge(d, true))}
-              <BoutonAgroboussole en={!fr} grand />
             </div>
           </details>
         </nav>
-        <div className="ml-auto flex items-center gap-4">
-          <BoutonAgroboussole en={!fr} />
+        <div className="ml-auto flex items-center gap-2 min-[640px]:gap-4">
+          <BoutonProjet en={!fr} division={currentKey} />
           {showEmail && (
             <a href="mailto:hello@xp-nova.com" className="hidden text-white/90 hover:text-white xl:inline font-medium no-underline">
               hello@xp-nova.com
