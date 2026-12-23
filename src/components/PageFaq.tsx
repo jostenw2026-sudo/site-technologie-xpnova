@@ -19,6 +19,7 @@ export default function PageFaq({ lang }: { lang: 'fr' | 'en' }) {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
+    inLanguage: lang,
     mainEntity: themes.flatMap((th) => th.questions.map((q) => ({ '@type': 'Question', name: q.q, acceptedAnswer: { '@type': 'Answer', text: q.r } }))),
   };
 
