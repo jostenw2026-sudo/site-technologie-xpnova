@@ -4,6 +4,7 @@ import TitreSection from '@/components/TitreSection';
 import { SchemaParcours } from '@/components/Schemas';
 import IntroPage from '@/components/IntroPage';
 import Illustration from '@/components/Illustration';
+import { JsonLd } from '@/components/JsonLd';
 
 // Titre et description : traduction de ceux de la page française (tableau de référencement
 // validé par la direction le 24/10/2026) ; liens canonical et hreflang.
@@ -128,8 +129,21 @@ export default function ServicesPageEN() {
     },
   ];
 
+  const structuredData = {
+    '@context': 'https://schema.org',
+    '@type': 'Service',
+    name: 'Technical engineering services — TECHNOLOGY XP-NOVA',
+    description: "Independent technical engineering advice in mechanization, irrigation, processing, storage, cold chain, energy, digital equipment and technical integration of agrosystem projects.",
+    serviceType: services.map((service) => service.title),
+    provider: { '@id': 'https://technologie.xp-nova.com/#organisation' },
+    areaServed: { '@type': 'Country', name: 'Cameroon' },
+    url: 'https://technologie.xp-nova.com/en/services',
+  };
+
   return (
-    <div className="flex flex-col">
+    <>
+      <JsonLd data={structuredData} />
+      <div className="flex flex-col">
       <section className="py-16 px-6 bg-white">
         <div className="max-w-6xl mx-auto">
           <h1 className="text-4xl font-bold text-[#0D1F5C] mb-6">Our technical engineering services</h1>
@@ -192,5 +206,6 @@ export default function ServicesPageEN() {
         </div>
       </section>
     </div>
+    </>
   );
 }
