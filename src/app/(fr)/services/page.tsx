@@ -100,7 +100,7 @@ export default function ServicesPage() {
         "Mesurer sur site que les performances réelles atteignent les seuils contractualisés, en conditions d'exploitation réelles.",
       description:
         'Tests de performance sur site : mesure des débits réels, vérification des capacités, validation des seuils, tests en conditions réelles.',
-      livrables: ['Rapport de tests', 'Validation des capacités', 'Certificat de conformité'],
+      livrables: ['Rapport de tests', 'Validation des capacités', 'Rapport de vérification de conformité aux spécifications'],
       role:
         "La vérification est factuelle et tracée ; elle ne se substitue pas à une certification réglementaire, hors du périmètre de XP-NOVA.",
       duree: '3 à 7 jours',
