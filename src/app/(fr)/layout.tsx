@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   // url « ./ » : l'adresse de la page (= sa canonical) ; image : opengraph-image.tsx
   // de ce dossier. Aucune page ne doit redéfinir openGraph : l'objet entier serait
   // remplacé, image comprise.
-  openGraph: { type: "website", url: "./", locale: "fr_FR", alternateLocale: "en_GB" },
+  openGraph: { type: "website", url: "./", locale: "fr_CM", alternateLocale: "en_GB" },
 };
 
 const divisions = [
