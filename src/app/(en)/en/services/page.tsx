@@ -100,7 +100,7 @@ export default function ServicesPageEN() {
         'Measure on site that actual performances reach contractual thresholds, in real operating conditions.',
       description:
         'On-site performance tests: measurement of actual flow rates, capacity verification, threshold validation, tests in real conditions.',
-      livrables: ['Test report', 'Capacity validation', 'Compliance certificate'],
+      livrables: ['Test report', 'Capacity validation', 'Specification compliance verification report'],
       role:
         'Verification is factual and traced; it does not replace regulatory certification, outside the scope of XP-NOVA.',
       duree: '3 to 7 days',
