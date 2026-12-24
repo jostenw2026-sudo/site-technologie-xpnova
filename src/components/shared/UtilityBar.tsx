@@ -106,7 +106,7 @@ export const UtilityBar: React.FC<UtilityBarProps> = ({
               <button
                 onClick={() => onLanguageChange(fr ? 'en' : 'fr')}
                 className="rounded border border-white/50 px-2 py-0.5 text-xs font-bold text-white hover:border-[#E9C25A] hover:text-[#E9C25A]"
-                aria-label={fr ? 'Version anglaise' : 'Version française'}
+                aria-label={fr ? 'EN — version anglaise' : 'FR — French version'}
               >
                 {fr ? 'EN' : 'FR'}
               </button>
@@ -114,7 +114,7 @@ export const UtilityBar: React.FC<UtilityBarProps> = ({
               <Link
                 href={autreLangue}
                 className="rounded border border-white/50 px-2 py-0.5 text-xs font-bold text-white no-underline hover:border-[#E9C25A] hover:text-[#E9C25A]"
-                aria-label={fr ? 'Version anglaise' : 'Version française'}
+                aria-label={fr ? 'EN — version anglaise' : 'FR — French version'}
               >
                 {fr ? 'EN' : 'FR'}
               </Link>
