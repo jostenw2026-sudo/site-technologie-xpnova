@@ -162,7 +162,7 @@ export function scriptGa4(id: string): string {
     "function charger(){if(window.__xpnGa4)return true;if(location.hostname!==H||!ID)return false;",
     "window.dataLayer=window.dataLayer||[];window.gtag=window.gtag||function(){dataLayer.push(arguments);};",
     `gtag('js',new Date());${SCRIPT_TRAFIC_INTERNE}gtag('config',ID,{send_page_view:false});`,
-    "var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+ID;document.head.appendChild(s);",
+    "var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+ID;function inject(){if(!s.isConnected)document.head.appendChild(s);}if(document.readyState==='complete'){if(window.requestIdleCallback)requestIdleCallback(inject,{timeout:2000});else setTimeout(inject,0);}else window.addEventListener('load',inject,{once:true});",
     "window.__xpnGa4={pageView:function(){if(!ok(location.search))return;if(window.__xpnGa4.derniere===location.pathname)return;window.__xpnGa4.derniere=location.pathname;gtag('event','page_view',{page_location:loc(),page_title:document.title,site:S,lang:lang()});}};",
     "return true;}",
     "if(!ok(location.search))return;if(!charger())return;window.__xpnGa4.pageView();",
