@@ -44,7 +44,7 @@ const divisions = [
   {
     key: 'technologie',
     name: 'TECHNOLOGY',
-    url: URL_SITES.technologie,
+    url: `${URL_SITES.technologie}/en`,
     accentColor: '#3D5A73',
   },
   {
