@@ -22,7 +22,7 @@ export const MESSAGES = {
     page: (titre: string) => `TECHNOLOGIE — Bonjour XP-NOVA TECHNOLOGIE, je vous écris depuis la page « ${titre} ».`,
     bouton: "Échanger sur WhatsApp",
     boutonCourt: "WhatsApp",
-    aria: "Ouvrir une conversation WhatsApp avec XP-NOVA TECHNOLOGIE",
+    aria: "Échanger sur WhatsApp",
     reponse: "Un expert vous répond sous 48 h ouvrées.",
   },
   en: {
@@ -31,7 +31,7 @@ export const MESSAGES = {
     page: (titre: string) => `TECHNOLOGY — Hello XP-NOVA TECHNOLOGY, I am writing from the page "${titre}".`,
     bouton: "Chat on WhatsApp",
     boutonCourt: "WhatsApp",
-    aria: "Open a WhatsApp conversation with XP-NOVA TECHNOLOGY",
+    aria: "Chat on WhatsApp",
     reponse: "An expert replies within 48 working hours.",
   },
 } as const;

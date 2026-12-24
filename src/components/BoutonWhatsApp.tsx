@@ -26,7 +26,7 @@ export default function BoutonWhatsApp({ lang }: { lang?: 'fr' | 'en' }) {
       target="_blank"
       rel="noopener noreferrer"
       aria-label={t.aria}
-      className="fixed bottom-5 right-5 z-50 flex items-center gap-2 rounded-full bg-[#25D366] px-4 py-3 text-sm font-semibold text-white shadow-lg hover:bg-[#1ebe5b] focus:outline-none focus:ring-2 focus:ring-[#D4A017] print:hidden"
+      className="fixed bottom-5 right-5 z-50 flex items-center gap-2 rounded-full bg-[#0B6B4F] px-4 py-3 text-sm font-semibold text-white shadow-lg hover:bg-[#075E54] focus:outline-none focus:ring-2 focus:ring-[#D4A017] print:hidden"
     >
       <IconeWhatsApp />
       <span className="hidden sm:inline">{t.bouton}</span>
