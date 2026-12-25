@@ -7,7 +7,7 @@ import { alternatesPour } from '@/lib/alternates';
 // validé par la direction le 24/10/2026) ; liens canonical et hreflang.
 export const metadata: Metadata = {
   alternates: alternatesPour('/en'),
-  title: 'Mechanisation, irrigation, greenhouses and Agritech — XP-NOVA',
+  title: 'Mechanisation, irrigation, greenhouses & Agritech — XP-NOVA',
   description:
     'Engineering for agricultural mechanisation, irrigation, greenhouses and Agritech for agrosystem projects in Cameroon.',
 };
