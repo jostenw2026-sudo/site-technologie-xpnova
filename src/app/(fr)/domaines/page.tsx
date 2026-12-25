@@ -187,9 +187,9 @@ export default function DomainesPage() {
     <div className="flex flex-col">
       <section className="py-16 px-6 bg-white">
         <div className="max-w-6xl mx-auto">
-          <h1 className="text-4xl font-bold text-[#0D1F5C] mb-6">Nos domaines d'intervention</h1>
+          <h1 className="text-4xl font-bold text-[#0D1F5C] mb-6">Nos domaines d’intervention</h1>
           <p className="text-lg text-[#5A6072] max-w-3xl">
-            Des équipements de production aux systèmes de stockage, en passant par l'énergie et la connectivité, nous couvrons l'ensemble des besoins techniques des projets agro-systémiques.
+            Des équipements de production aux systèmes de stockage, en passant par l’énergie et la connectivité, nous couvrons l’ensemble des besoins techniques des projets agro-systémiques.
           </p>
           <IntroPage cle="domaines" lang="fr">
             <SchemaFlux lang="fr" />
