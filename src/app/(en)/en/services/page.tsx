@@ -10,9 +10,9 @@ import { JsonLd } from '@/components/JsonLd';
 // validé par la direction le 24/10/2026) ; liens canonical et hreflang.
 export const metadata: Metadata = {
   alternates: alternatesPour('/en/services'),
-  title: 'Our technical engineering services — TECHNOLOGY XP-NOVA',
+  title: 'Services: mechanisation, irrigation, greenhouses, Agritech',
   description:
-    "XP-NOVA's technical engineering services: mechanization, irrigation, processing, storage, cold chain, energy and digital equipment.",
+    "XP-NOVA engineering: agricultural mechanisation, irrigation, greenhouses, Agritech and technical integration for agrosystem projects.",
 };
 
 export default function ServicesPageEN() {
@@ -133,7 +133,7 @@ export default function ServicesPageEN() {
     '@context': 'https://schema.org',
     '@type': 'Service',
     name: 'Technical engineering services — TECHNOLOGY XP-NOVA',
-    description: "Independent technical engineering advice in mechanization, irrigation, processing, storage, cold chain, energy, digital equipment and technical integration of agrosystem projects.",
+    description: "Independent advice in agricultural mechanisation, irrigation, greenhouses and Agritech, as well as technical integration for agrosystem projects.",
     serviceType: services.map((service) => service.title),
     provider: { '@id': 'https://technologie.xp-nova.com/#organisation' },
     areaServed: { '@type': 'Country', name: 'Cameroon' },

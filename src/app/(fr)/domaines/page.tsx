@@ -10,9 +10,9 @@ import { getReferentiel } from '@/lib/referentiel';
 // liens canonical et hreflang.
 export const metadata: Metadata = {
   alternates: alternatesPour('/domaines'),
-  title: "Domaines d'intervention — TECHNOLOGIE XP-NOVA",
+  title: 'Domaines : mécanisation, irrigation, serres, Agritech',
   description:
-    "Mécanisation, irrigation, transformation, stockage, froid, énergie, manutention, numérique : les domaines d'intervention de la division TECHNOLOGIE.",
+    "Mécanisation, irrigation, serres et Agritech : les quatre axes d'ingénierie de TECHNOLOGIE XP-NOVA pour les projets d'agrosystème.",
 };
 
 // Les 8 cartes suivent l'ordre T1..T8 du référentiel RT-TECH (src/content/rt-tech.fr.json).
@@ -61,7 +61,7 @@ export default function DomainesPage() {
       services: ['Analyse du besoin', 'Dimensionnement', 'Architecture technique'],
     },
     {
-      title: 'Environnements de production contrôlés',
+      title: 'Serres et environnements de production contrôlés',
       image: '/images/illustrations/serres-agricoles.webp',
       enjeu:
         "Les serres protègent les cultures des aléas climatiques et permettent une maîtrise du microclimat. Mal conçues, elles génèrent surchauffes, maladies et rendements inférieurs aux attentes.",
@@ -162,21 +162,21 @@ export default function DomainesPage() {
       services: ['Architecture technique', 'Dimensionnement', 'Cahiers des charges'],
     },
     {
-      title: 'Équipements numériques',
+      title: 'Agritech et équipements numériques',
       image: '/images/illustrations/equipements-numeriques.webp',
       enjeu:
         "La donnée et le pilotage deviennent un levier de performance des systèmes productifs. Un choix numérique inadapté génère des coûts sans valeur opérationnelle.",
       description:
-        'Logiciels de gestion, capteurs et IoT, connectivité, systèmes de monitoring et de pilotage.',
+        'Agriculture de précision, capteurs et IoT, drones, télédétection, logiciels agricoles, intelligence artificielle et automatisation des systèmes de production.',
       perimetre: [
-        "Expression du besoin numérique et des indicateurs de pilotage attendus.",
-        "Architecture des systèmes : capteurs, réseaux, supervision et données.",
-        "Spécifications des solutions logicielles et de la connectivité.",
-        "Cadrage de l'intégration et des conditions de réception.",
+        "Cadrage des besoins d'agriculture de précision et des indicateurs de pilotage attendus.",
+        "Intégration des capteurs, stations météo, drones, télédétection, SIG, réseaux et plateformes de supervision.",
+        "Spécifications des logiciels agricoles, outils d'aide à la décision, solutions d'IA et de connectivité.",
+        "Cadrage de l'automatisation, de l'interopérabilité et des conditions de réception des solutions Agritech.",
       ],
       livrables: [
-        'Cadrage fonctionnel du besoin numérique',
-        'Architecture du système de supervision',
+        'Cadrage fonctionnel des besoins Agritech et de précision',
+        'Architecture des systèmes connectés et de supervision',
         "Cahier des charges des solutions et de l'intégration",
       ],
       services: ['Architecture technique', 'Cahiers des charges', "Assistance à l'intégration"],
@@ -187,9 +187,9 @@ export default function DomainesPage() {
     <div className="flex flex-col">
       <section className="py-16 px-6 bg-white">
         <div className="max-w-6xl mx-auto">
-          <h1 className="text-4xl font-bold text-[#0D1F5C] mb-6">Nos domaines d'intervention</h1>
+          <h1 className="text-4xl font-bold text-[#0D1F5C] mb-6">Nos domaines d’intervention</h1>
           <p className="text-lg text-[#5A6072] max-w-3xl">
-            Des équipements de production aux systèmes de stockage, en passant par l'énergie et la connectivité, nous couvrons l'ensemble des besoins techniques des projets agro-systémiques.
+            Des équipements de production aux systèmes de stockage, en passant par l’énergie et la connectivité, nous couvrons l’ensemble des besoins techniques des projets agro-systémiques.
           </p>
           <IntroPage cle="domaines" lang="fr">
             <SchemaFlux lang="fr" />
@@ -213,7 +213,7 @@ export default function DomainesPage() {
                 </h2>
                 <p className="text-[#5A6072] mb-4">{domaine.enjeu}</p>
                 <div className="mb-4">
-                  <h3 className="text-sm font-semibold text-[#0D1F5C] mb-2">Périmètre d'ingénierie XP-NOVA</h3>
+                  <h3 className="text-sm font-semibold text-[#0D1F5C] mb-2">Périmètre d’ingénierie XP-NOVA</h3>
                   <ul className="text-sm text-[#5A6072] list-disc list-inside">
                     {domaine.perimetre.map((p) => (
                       <li key={p}>{p}</li>

@@ -7,9 +7,9 @@ import IntroPage from '@/components/IntroPage';
 // liens canonical et hreflang.
 export const metadata: Metadata = {
   alternates: alternatesPour('/'),
-  title: 'Ingénierie des équipements et systèmes techniques — XP-NOVA',
+  title: 'Mécanisation, irrigation, serres et Agritech — XP-NOVA',
   description:
-    "Mécanisation, irrigation, transformation, stockage, froid, énergie et numérique : l'ingénierie des équipements des projets agro-systémiques au Cameroun.",
+    "Ingénierie de la mécanisation agricole, de l’irrigation, des serres et de l’Agritech pour les projets agro-systémiques au Cameroun.",
 };
 
 export default function Home() {
@@ -19,10 +19,10 @@ export default function Home() {
       <section className="py-20 px-6 bg-[#22364A] text-white border-b-4 border-[#D4A017] sur-fonce">
         <div className="max-w-6xl mx-auto">
           <h1 className="text-4xl md:text-5xl font-bold text-white mb-6">
-            Ingénierie des équipements et systèmes techniques
+            Ingénierie de la mécanisation, de l’irrigation, des serres et de l’Agritech
           </h1>
           <p className="text-lg text-[#E4E8F3] max-w-3xl">
-            Nous concevons et dimensionnons les équipements techniques et numériques nécessaires à vos projets agro-systémiques, de la mécanisation à la chaîne du froid, en passant par l'irrigation et les systèmes de connectivité.
+            Nous concevons et dimensionnons les solutions de mécanisation agricole, d’irrigation, de serres et d’Agritech, ainsi que les équipements de transformation, de stockage, d’énergie et de connectivité nécessaires à vos projets agro-systémiques.
           </p>
           <div className="mt-8 flex flex-wrap gap-4">
             <a
@@ -45,7 +45,7 @@ export default function Home() {
       <section className="py-8 px-6 bg-[#F4F5F8] border-l-4 border-[#D4A017]">
         <div className="max-w-6xl mx-auto">
           <p className="text-[#0D1F5C]">
-            <strong>Notre rôle :</strong> XP-NOVA assure l'ingénierie, les études et les spécifications techniques. La fourniture d'équipements, les travaux d'installation et l'exploitation sont confiés à des prestataires spécialisés sélectionnés selon vos besoins.
+            <strong>Notre rôle :</strong> XP-NOVA assure l’ingénierie, les études et les spécifications techniques. La fourniture d’équipements, les travaux d’installation et l’exploitation sont confiés à des prestataires spécialisés sélectionnés selon vos besoins.
           </p>
         </div>
       </section>
@@ -64,7 +64,7 @@ export default function Home() {
         <div className="max-w-6xl mx-auto">
           <h2 className="text-2xl font-bold text-[#0D1F5C] mb-4">8 domaines pour des projets complets</h2>
           <p className="text-[#5A6072] mb-8">
-            Des équipements de production aux systèmes de stockage, en passant par l'énergie et la connectivité, nous couvrons l'ensemble des besoins techniques des projets agro-systémiques.
+            Des équipements de production aux systèmes de stockage, en passant par l’énergie et la connectivité, nous couvrons l’ensemble des besoins techniques des projets agro-systémiques.
           </p>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {[
@@ -77,7 +77,7 @@ export default function Home() {
                 description: "Systèmes d'irrigation (goutte-à-goutte, aspersion, gravitaire), pompage, traitement et stockage de l'eau.",
               },
               {
-                title: 'Environnements de production contrôlés',
+                title: 'Serres et environnements de production contrôlés',
                 description: 'Serres, tunnels et ombrières, bâtiments d\'élevage, couvoirs et aquaculture : maîtrise du climat et de la biosécurité.',
               },
               {
@@ -97,8 +97,8 @@ export default function Home() {
                 description: 'Convoyeurs, chariots élévateurs, systèmes de manutention, équipements de logistique interne.',
               },
               {
-                title: 'Équipements numériques',
-                description: 'Logiciels de gestion, capteurs et IoT, connectivité, systèmes de monitoring et de pilotage.',
+                title: 'Agritech et équipements numériques',
+                description: 'Agriculture de précision, capteurs et IoT, drones, télédétection, logiciels agricoles, intelligence artificielle et automatisation des systèmes de production.',
               },
             ].map((domaine) => (
               <a
@@ -119,7 +119,7 @@ export default function Home() {
         <div className="max-w-6xl mx-auto">
           <h2 className="text-2xl font-bold text-[#0D1F5C] mb-4">10 services pour des choix éclairés</h2>
           <p className="text-[#5A6072] mb-8">
-            Nous accompagnons vos projets de l'analyse du besoin jusqu'à la réception des équipements, en passant par la conception des spécifications et la sélection des solutions.
+            Nous accompagnons vos projets de l’analyse du besoin jusqu’à la réception des équipements, en passant par la conception des spécifications et la sélection des solutions.
           </p>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {[
@@ -180,7 +180,7 @@ export default function Home() {
       {/* CTA final */}
       <section className="py-16 px-6 bg-[#0D1F5C] text-white">
         <div className="max-w-6xl mx-auto text-center">
-          <h2 className="text-2xl font-bold mb-4">Votre projet a besoin d'une expertise technique ?</h2>
+          <h2 className="text-2xl font-bold mb-4">Votre projet a besoin d’une expertise technique ?</h2>
           <p className="mb-8 text-[#D4A017]">
             Nos ingénieurs vous accompagnent dans la conception et le dimensionnement des équipements et systèmes techniques adaptés à votre contexte.
           </p>

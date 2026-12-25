@@ -643,7 +643,7 @@
     },
     {
       "code": "T3",
-      "nom": "Environnements de production contrôlés",
+      "nom": "Serres et environnements de production contrôlés",
       "slug": "environnements-controles",
       "transversal": false,
       "sousFonctions": [
@@ -1953,7 +1953,7 @@
     },
     {
       "code": "T8",
-      "nom": "Équipements numériques",
+      "nom": "Agritech et équipements numériques",
       "slug": "equipements-numeriques",
       "transversal": true,
       "sousFonctions": [
