@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   alternates: alternatesPour('/domaines'),
   title: 'Domaines : mécanisation, irrigation, serres, Agritech',
   description:
-    "Mécanisation agricole, irrigation, serres et Agritech : les quatre axes prioritaires de la division TECHNOLOGIE, intégrés à l'ingénierie des équipements des agrosystèmes.",
+    "Mécanisation, irrigation, serres et Agritech : les quatre axes d'ingénierie de TECHNOLOGIE XP-NOVA pour les projets d'agrosystème.",
 };
 
 // Les 8 cartes suivent l'ordre T1..T8 du référentiel RT-TECH (src/content/rt-tech.fr.json).
