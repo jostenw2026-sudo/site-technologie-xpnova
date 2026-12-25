@@ -643,7 +643,7 @@
     },
     {
       "code": "T3",
-      "nom": "Controlled production environments",
+      "nom": "Greenhouses and controlled production environments",
       "slug": "controlled-environments",
       "transversal": false,
       "sousFonctions": [
@@ -1953,7 +1953,7 @@
     },
     {
       "code": "T8",
-      "nom": "Digital equipment",
+      "nom": "Agritech and digital equipment",
       "slug": "digital-equipment",
       "transversal": true,
       "sousFonctions": [
