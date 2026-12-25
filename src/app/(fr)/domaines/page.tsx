@@ -10,9 +10,9 @@ import { getReferentiel } from '@/lib/referentiel';
 // liens canonical et hreflang.
 export const metadata: Metadata = {
   alternates: alternatesPour('/domaines'),
-  title: "Domaines d'intervention — TECHNOLOGIE XP-NOVA",
+  title: 'Mécanisation, irrigation, serres et Agritech — XP-NOVA',
   description:
-    "Mécanisation, irrigation, transformation, stockage, froid, énergie, manutention, numérique : les domaines d'intervention de la division TECHNOLOGIE.",
+    "Mécanisation agricole, irrigation, serres et Agritech : les quatre axes prioritaires de la division TECHNOLOGIE, intégrés à l'ingénierie des équipements des agrosystèmes.",
 };
 
 // Les 8 cartes suivent l'ordre T1..T8 du référentiel RT-TECH (src/content/rt-tech.fr.json).
@@ -61,7 +61,7 @@ export default function DomainesPage() {
       services: ['Analyse du besoin', 'Dimensionnement', 'Architecture technique'],
     },
     {
-      title: 'Environnements de production contrôlés',
+      title: 'Serres et environnements de production contrôlés',
       image: '/images/illustrations/serres-agricoles.webp',
       enjeu:
         "Les serres protègent les cultures des aléas climatiques et permettent une maîtrise du microclimat. Mal conçues, elles génèrent surchauffes, maladies et rendements inférieurs aux attentes.",
@@ -162,21 +162,21 @@ export default function DomainesPage() {
       services: ['Architecture technique', 'Dimensionnement', 'Cahiers des charges'],
     },
     {
-      title: 'Équipements numériques',
+      title: 'Agritech et équipements numériques',
       image: '/images/illustrations/equipements-numeriques.webp',
       enjeu:
         "La donnée et le pilotage deviennent un levier de performance des systèmes productifs. Un choix numérique inadapté génère des coûts sans valeur opérationnelle.",
       description:
-        'Logiciels de gestion, capteurs et IoT, connectivité, systèmes de monitoring et de pilotage.',
+        'Agriculture de précision, capteurs et IoT, drones, télédétection, logiciels agricoles, intelligence artificielle et automatisation des systèmes de production.',
       perimetre: [
-        "Expression du besoin numérique et des indicateurs de pilotage attendus.",
-        "Architecture des systèmes : capteurs, réseaux, supervision et données.",
-        "Spécifications des solutions logicielles et de la connectivité.",
-        "Cadrage de l'intégration et des conditions de réception.",
+        "Cadrage des besoins d'agriculture de précision et des indicateurs de pilotage attendus.",
+        "Intégration des capteurs, stations météo, drones, télédétection, SIG, réseaux et plateformes de supervision.",
+        "Spécifications des logiciels agricoles, outils d'aide à la décision, solutions d'IA et de connectivité.",
+        "Cadrage de l'automatisation, de l'interopérabilité et des conditions de réception des solutions Agritech.",
       ],
       livrables: [
-        'Cadrage fonctionnel du besoin numérique',
-        'Architecture du système de supervision',
+        'Cadrage fonctionnel des besoins Agritech et de précision',
+        'Architecture des systèmes connectés et de supervision',
         "Cahier des charges des solutions et de l'intégration",
       ],
       services: ['Architecture technique', 'Cahiers des charges', "Assistance à l'intégration"],
