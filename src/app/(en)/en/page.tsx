@@ -7,9 +7,9 @@ import { alternatesPour } from '@/lib/alternates';
 // validé par la direction le 24/10/2026) ; liens canonical et hreflang.
 export const metadata: Metadata = {
   alternates: alternatesPour('/en'),
-  title: 'Engineering of technical equipment and systems — XP-NOVA',
+  title: 'Mechanisation, irrigation, greenhouses and Agritech — XP-NOVA',
   description:
-    'Mechanization, irrigation, processing, storage, cold chain, energy and digital: equipment engineering for agro-systemic projects in Cameroon.',
+    'Engineering for agricultural mechanisation, irrigation, greenhouses and Agritech for agrosystem projects in Cameroon.',
 };
 
 export default function HomeEN() {
@@ -19,10 +19,10 @@ export default function HomeEN() {
       <section className="py-20 px-6 bg-[#22364A] text-white border-b-4 border-[#D4A017] sur-fonce">
         <div className="max-w-6xl mx-auto">
           <h1 className="text-4xl md:text-5xl font-bold text-white mb-6">
-            Engineering of technical equipment and systems
+            Engineering for mechanisation, irrigation, greenhouses and Agritech
           </h1>
           <p className="text-lg text-[#E4E8F3] max-w-3xl">
-            We design and size the technical and digital equipment required for your agro-systemic projects, from mechanization to cold chain, including irrigation and connectivity systems.
+            We design and size agricultural mechanisation, irrigation, greenhouse and Agritech solutions, alongside the processing, storage, energy and connectivity equipment required for your agrosystem projects.
           </p>
           <div className="mt-8 flex flex-wrap gap-4">
             <a
@@ -77,7 +77,7 @@ export default function HomeEN() {
                 description: 'Irrigation systems (drip, sprinkler, gravity), pumping, water treatment and storage.',
               },
               {
-                title: 'Controlled production environments',
+                title: 'Greenhouses and controlled production environments',
                 description: 'Greenhouses, tunnels and shade houses, livestock buildings, hatcheries and aquaculture: climate control and biosecurity.',
               },
               {
@@ -97,8 +97,8 @@ export default function HomeEN() {
                 description: 'Conveyors, forklifts, handling systems, internal logistics equipment.',
               },
               {
-                title: 'Digital equipment',
-                description: 'Management software, sensors and IoT, connectivity, monitoring and control systems.',
+                title: 'Agritech and digital equipment',
+                description: 'Precision agriculture, sensors and IoT, drones, remote sensing, agricultural software, artificial intelligence and automated production systems.',
               },
             ].map((domaine) => (
               <a
