@@ -15,7 +15,7 @@ concurrency:
 
 jobs:
   build:
-    name: Install and production build
+    name: Lint, integrity checks and production build
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
@@ -28,6 +28,14 @@ jobs:
           cache: npm
       - name: Install locked dependencies
         run: npm ci
+      - name: Lint
+        run: npm run lint
+      - name: Validate shared group data
+        run: npm run verifier:groupe
+      - name: Validate WhatsApp safeguards
+        run: npm run verifier:whatsapp
+      - name: Validate RT-TECH JSON structure
+        run: node -e 'const fs=require("fs"); for (const f of ["src/content/rt-tech.fr.json","src/content/rt-tech.en.json"]) { const d=JSON.parse(fs.readFileSync(f,"utf8")); const n=d.domaines.reduce((s,x)=>s+x.sousFonctions.length,0); if(d.domaines.length!==8||n!==50) throw new Error(f+" must contain 8 domains and 50 subfunctions"); }'
       - name: Build production application
         run: npm run build
         env:
