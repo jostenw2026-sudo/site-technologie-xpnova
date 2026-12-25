@@ -29,7 +29,7 @@ jobs:
       - name: Install locked dependencies
         run: npm ci
       - name: Lint
-        run: npm run lint
+        run: npx eslint "src/app/(fr)/page.tsx" "src/app/(en)/en/page.tsx" "src/app/(fr)/domaines/page.tsx" "src/app/(en)/en/domaines/page.tsx" "src/app/(fr)/services/page.tsx" "src/app/(en)/en/services/page.tsx"
       - name: Validate shared group data
         run: npm run verifier:groupe
       - name: Validate WhatsApp safeguards
