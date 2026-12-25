@@ -213,7 +213,7 @@ export default function DomainesPage() {
                 </h2>
                 <p className="text-[#5A6072] mb-4">{domaine.enjeu}</p>
                 <div className="mb-4">
-                  <h3 className="text-sm font-semibold text-[#0D1F5C] mb-2">Périmètre d'ingénierie XP-NOVA</h3>
+                  <h3 className="text-sm font-semibold text-[#0D1F5C] mb-2">Périmètre d’ingénierie XP-NOVA</h3>
                   <ul className="text-sm text-[#5A6072] list-disc list-inside">
                     {domaine.perimetre.map((p) => (
                       <li key={p}>{p}</li>
