@@ -10,7 +10,7 @@ import { JsonLd } from '@/components/JsonLd';
 // liens canonical et hreflang.
 export const metadata: Metadata = {
   alternates: alternatesPour('/services'),
-  title: 'Services de mécanisation, irrigation, serres et Agritech — XP-NOVA',
+  title: 'Services : mécanisation, irrigation, serres, Agritech',
   description:
     "Ingénierie XP-NOVA : mécanisation agricole, irrigation, serres, Agritech et intégration technique des projets d'agrosystème.",
 };
