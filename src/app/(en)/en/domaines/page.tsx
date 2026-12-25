@@ -10,9 +10,9 @@ import { getReferentiel } from '@/lib/referentiel';
 // validé par la direction le 24/10/2026) ; liens canonical et hreflang.
 export const metadata: Metadata = {
   alternates: alternatesPour('/en/domaines'),
-  title: 'Domains of intervention — TECHNOLOGY XP-NOVA',
+  title: 'Mechanisation, irrigation, greenhouses and Agritech — XP-NOVA',
   description:
-    'Mechanization, irrigation, processing, storage, cold chain, energy, handling, digital: the domains of intervention of the TECHNOLOGY division.',
+    'Agricultural mechanisation, irrigation, greenhouses and Agritech: the four priority areas of TECHNOLOGY, integrated into agrosystem equipment engineering.',
 };
 
 // The 8 cards follow the T1..T8 order of the RT-TECH reference (src/content/rt-tech.en.json).
@@ -61,7 +61,7 @@ export default function DomainesPage() {
       services: ['Needs Analysis', 'Sizing', 'Technical Architecture'],
     },
     {
-      title: 'Controlled production environments',
+      title: 'Greenhouses and controlled production environments',
       image: '/images/illustrations/serres-agricoles.webp',
       enjeu:
         "Greenhouses protect crops from climatic hazards and enable microclimate control. Poorly designed, they generate overheating, diseases and yields below expectations.",
@@ -162,21 +162,21 @@ export default function DomainesPage() {
       services: ['Technical Architecture', 'Sizing', 'Specifications'],
     },
     {
-      title: 'Digital Equipment',
+      title: 'Agritech and digital equipment',
       image: '/images/illustrations/equipements-numeriques.webp',
       enjeu:
         "Data and control become a performance lever for production systems. An unsuitable digital choice generates costs without operational value.",
       description:
-        'Management software, sensors and IoT, connectivity, monitoring and control systems.',
+        'Precision agriculture, sensors and IoT, drones, remote sensing, agricultural software, artificial intelligence and automated production systems.',
       perimetre: [
-        "Expression of digital needs and expected management indicators.",
-        "System architecture: sensors, networks, supervision and data.",
-        "Specifications for software solutions and connectivity.",
-        "Framework for integration and acceptance conditions.",
+        "Framing precision agriculture needs and expected management indicators.",
+        "Integration of sensors, weather stations, drones, remote sensing, GIS, networks and supervision platforms.",
+        "Specifications for farm software, decision-support tools, AI and connectivity solutions.",
+        "Framing automation, interoperability and acceptance conditions for Agritech solutions.",
       ],
       livrables: [
-        'Functional framework for digital needs',
-        'Supervision system architecture',
+        'Functional framework for Agritech and precision needs',
+        'Connected systems and supervision architecture',
         "Specifications for solutions and integration",
       ],
       services: ['Technical Architecture', 'Specifications', "Integration Support"],
