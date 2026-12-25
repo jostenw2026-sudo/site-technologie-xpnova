@@ -7,9 +7,9 @@ import IntroPage from '@/components/IntroPage';
 // liens canonical et hreflang.
 export const metadata: Metadata = {
   alternates: alternatesPour('/'),
-  title: 'Ingénierie des équipements et systèmes techniques — XP-NOVA',
+  title: 'Mécanisation, irrigation, serres et Agritech — XP-NOVA',
   description:
-    "Mécanisation, irrigation, transformation, stockage, froid, énergie et numérique : l'ingénierie des équipements des projets agro-systémiques au Cameroun.",
+    "Ingénierie de la mécanisation agricole, de l’irrigation, des serres et de l’Agritech pour les projets agro-systémiques au Cameroun.",
 };
 
 export default function Home() {
@@ -19,10 +19,10 @@ export default function Home() {
       <section className="py-20 px-6 bg-[#22364A] text-white border-b-4 border-[#D4A017] sur-fonce">
         <div className="max-w-6xl mx-auto">
           <h1 className="text-4xl md:text-5xl font-bold text-white mb-6">
-            Ingénierie des équipements et systèmes techniques
+            Ingénierie de la mécanisation, de l’irrigation, des serres et de l’Agritech
           </h1>
           <p className="text-lg text-[#E4E8F3] max-w-3xl">
-            Nous concevons et dimensionnons les équipements techniques et numériques nécessaires à vos projets agro-systémiques, de la mécanisation à la chaîne du froid, en passant par l'irrigation et les systèmes de connectivité.
+            Nous concevons et dimensionnons les solutions de mécanisation agricole, d’irrigation, de serres et d’Agritech, ainsi que les équipements de transformation, de stockage, d’énergie et de connectivité nécessaires à vos projets agro-systémiques.
           </p>
           <div className="mt-8 flex flex-wrap gap-4">
             <a
@@ -77,7 +77,7 @@ export default function Home() {
                 description: "Systèmes d'irrigation (goutte-à-goutte, aspersion, gravitaire), pompage, traitement et stockage de l'eau.",
               },
               {
-                title: 'Environnements de production contrôlés',
+                title: 'Serres et environnements de production contrôlés',
                 description: 'Serres, tunnels et ombrières, bâtiments d\'élevage, couvoirs et aquaculture : maîtrise du climat et de la biosécurité.',
               },
               {
@@ -97,8 +97,8 @@ export default function Home() {
                 description: 'Convoyeurs, chariots élévateurs, systèmes de manutention, équipements de logistique interne.',
               },
               {
-                title: 'Équipements numériques',
-                description: 'Logiciels de gestion, capteurs et IoT, connectivité, systèmes de monitoring et de pilotage.',
+                title: 'Agritech et équipements numériques',
+                description: 'Agriculture de précision, capteurs et IoT, drones, télédétection, logiciels agricoles, intelligence artificielle et automatisation des systèmes de production.',
               },
             ].map((domaine) => (
               <a
