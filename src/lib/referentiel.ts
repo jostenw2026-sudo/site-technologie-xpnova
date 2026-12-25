@@ -133,8 +133,16 @@ function nomTitre(nom: string, libelle: string | undefined, lang: Lang): string 
   return libelle && nomsHomonymes(lang).has(cleNom(nom, lang)) ? `${nom} (${libelle})` : nom;
 }
 
+// Libellés courts réservés aux métadonnées lorsque le nom d'une fiche est homonyme.
+// Ils conservent le domaine parent tout en permettant au titre HTML de respecter la limite
+// éditoriale de 60 caractères. Le nom complet du domaine reste inchangé dans le contenu visible.
+const LIBELLES_TITRE_DOMAINE: Partial<Record<string, Record<Lang, string>>> = {
+  T3: { fr: "Serres", en: "Greenhouses" },
+};
+
 export function nomTitreSousFonction(domaine: Domaine, sf: SousFonction, lang: Lang): string {
-  return nomTitre(sf.nom, domaine.nom, lang);
+  const libelle = LIBELLES_TITRE_DOMAINE[domaine.code]?.[lang] ?? domaine.nom;
+  return nomTitre(sf.nom, libelle, lang);
 }
 
 export function nomTitreFiliere(f: Filiere, lang: Lang): string {
