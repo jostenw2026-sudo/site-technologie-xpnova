@@ -191,7 +191,7 @@ export default function ServicesPage() {
           <div className="p-6 bg-[#F4F5F8] border-l-4 border-[#D4A017] mb-8">
             <h2 className="text-xl font-bold text-[#0D1F5C] mb-3">Ce que nous ne faisons pas</h2>
             <ul className="text-[#5A6072] list-disc list-inside">
-              <li>Fourniture d’équipements (nous ne vendons pas d'équipements)</li>
+              <li>Fourniture d’équipements (nous ne vendons pas d’équipements)</li>
               <li>Travaux d’installation (nous ne réalisons pas les installations)</li>
               <li>Exploitation et maintenance (nous n’assurons pas la maintenance)</li>
               <li>Certification réglementaire (une vérification technique n’est pas une certification)</li>
