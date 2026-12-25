@@ -10,7 +10,7 @@ import { getReferentiel } from '@/lib/referentiel';
 // liens canonical et hreflang.
 export const metadata: Metadata = {
   alternates: alternatesPour('/domaines'),
-  title: 'Mécanisation, irrigation, serres et Agritech — XP-NOVA',
+  title: 'Domaines : mécanisation, irrigation, serres, Agritech',
   description:
     "Mécanisation agricole, irrigation, serres et Agritech : les quatre axes prioritaires de la division TECHNOLOGIE, intégrés à l'ingénierie des équipements des agrosystèmes.",
 };
