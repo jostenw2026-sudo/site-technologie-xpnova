@@ -10,7 +10,7 @@ import { getReferentiel } from '@/lib/referentiel';
 // validé par la direction le 24/10/2026) ; liens canonical et hreflang.
 export const metadata: Metadata = {
   alternates: alternatesPour('/en/domaines'),
-  title: 'Mechanisation, irrigation, greenhouses and Agritech — XP-NOVA',
+  title: 'Technology domains: mechanisation, irrigation & Agritech',
   description:
     'Agricultural mechanisation, irrigation, greenhouses and Agritech: the four priority areas of TECHNOLOGY, integrated into agrosystem equipment engineering.',
 };
