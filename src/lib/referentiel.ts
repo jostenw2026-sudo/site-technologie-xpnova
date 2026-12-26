@@ -140,8 +140,12 @@ const LIBELLES_TITRE_DOMAINE: Partial<Record<string, Record<Lang, string>>> = {
   T3: { fr: "Serres", en: "Greenhouses" },
 };
 
+const LIBELLES_TITRE_SOUS_FONCTION: Partial<Record<string, Record<Lang, string>>> = {
+  "T3.5": { fr: "équipements", en: "equipment" },
+};
+
 export function nomTitreSousFonction(domaine: Domaine, sf: SousFonction, lang: Lang): string {
-  const libelle = LIBELLES_TITRE_DOMAINE[domaine.code]?.[lang] ?? domaine.nom;
+  const libelle = LIBELLES_TITRE_SOUS_FONCTION[sf.code]?.[lang] ?? LIBELLES_TITRE_DOMAINE[domaine.code]?.[lang] ?? domaine.nom;
   return nomTitre(sf.nom, libelle, lang);
 }
 
@@ -208,7 +212,8 @@ export function initialeMinuscule(s: string, lang: Lang): string {
 export function descriptionSousFonction(domaine: Domaine, sf: SousFonction, lang: Lang): string {
   const eq = sf.equipements.map((e) => initialeMinuscule(e.nom, lang));
   const deuxPoints = lang === 'en' ? ': ' : ' : ';
-  const phrase = (k: number) => `${domaine.nom}${deuxPoints}${enumeration(eq.slice(0, k), lang, k === eq.length)}. ${sf.grandeurs}.`;
+  const nomDomaine = sf.code === 'T3.5' ? sf.nom : domaine.nom;
+  const phrase = (k: number) => `${nomDomaine}${deuxPoints}${enumeration(eq.slice(0, k), lang, k === eq.length)}. ${sf.grandeurs}.`;
   let k = eq.length;
   while (k > 1 && phrase(k).length > DESCRIPTION_MAX) k--;
   return apostropheTypographique(phrase(k));
