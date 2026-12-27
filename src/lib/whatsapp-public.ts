@@ -1,12 +1,6 @@
-// Canal WhatsApp côté visiteur (décision DG du 21/10/2026 : WhatsApp systématique).
-// Distinct de src/lib/whatsapp.ts, qui alerte l'équipe via Green API côté serveur.
-//
-// Numéro affiché et utilisé dans wa.me : NEXT_PUBLIC_WHATSAPP_NUMERO (chiffres seuls, indicatif
-// compris), à défaut le numéro du site. Changer de numéro = une variable Coolify, aucun code.
-
-export const NUMERO_WHATSAPP = (process.env.NEXT_PUBLIC_WHATSAPP_NUMERO ?? "237670034000").replace(/\D/g, "");
-
-export const NUMERO_WHATSAPP_AFFICHE = `+${NUMERO_WHATSAPP.slice(0, 3)} ${NUMERO_WHATSAPP.slice(3, 6)} ${NUMERO_WHATSAPP.slice(6, 9)} ${NUMERO_WHATSAPP.slice(9)}`.trim();
+// Numéro public connecté à Conversations (wa.xp-nova.com). Le visiteur confirme l’envoi dans WhatsApp.
+export const NUMERO_WHATSAPP = "15559021857";
+export const NUMERO_WHATSAPP_AFFICHE = "+1 555-902-1857";
 
 /** Lien wa.me avec message pré-rédigé (le visiteur peut le modifier avant d'envoyer). */
 export function lienWhatsapp(message: string): string {
