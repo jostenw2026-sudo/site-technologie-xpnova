@@ -1,12 +1,10 @@
-'use client';
-
 import React from 'react';
 import Link from 'next/link';
-import { usePathname } from 'next/navigation';
-import { pageEquivalente, type Paire } from '@/lib/pages-miroir';
 import { URL_SITES } from "@/lib/sites";
 import BoutonWhatsApp from "@/components/BoutonWhatsApp";
 import { BoutonProjet } from "@/components/BoutonProjet";
+import LanguageToggle from "@/components/shared/LanguageToggle";
+import type { Paire } from '@/lib/pages-miroir';
 
 export interface Division {
   key: string;
@@ -22,41 +20,25 @@ export interface UtilityBarProps {
   showPortal?: boolean;
   showLanguageToggle?: boolean;
   currentLang?: 'fr' | 'en';
-  onLanguageChange?: (lang: 'fr' | 'en') => void;
   className?: string;
   /** Clé de la division courante : rendue en badge non-cliquable. */
   currentKey?: string;
-  /**
-   * Fiches appariées FR ↔ EN par code (src/lib/alternates.ts, fournies par le layout) :
-   * le bouton FR/EN mène à la fiche équivalente, comme les liens hreflang.
-   */
+  /** Fiches appariées FR ↔ EN, utilisées par le petit sélecteur client. */
   fiches?: readonly Paire[];
 }
 
-/**
- * Barre du groupe — charte A (lot 6 de la recette, 19/10/2026), commune aux cinq sites.
- * - Navy du groupe ; XP-NOVA (lien vers le portail), « Nos divisions », quatre badges
- *   aux accents de division de la charte (texte blanc ≥ 5,13:1) ; la division courante
- *   est un badge non cliquable (aria-current) à anneau blanc.
- * - Sous 768 px : une seule ligne, les badges passent dans « Nos divisions ▾ ».
- * - Collante avec la navigation, dans un même bloc (demande du DG, 20/10/2026) ; une seule ligne en mobile.
- * - « Soumettre mon projet » à la place d'AGROBOUSSOLE, toujours visible (décision du DG du 16/12/2026).
- */
+/** Barre du groupe : le rendu commun reste serveur ; seul le changement de langue est interactif. */
 export const UtilityBar: React.FC<UtilityBarProps> = ({
   divisions,
   siteUrl = URL_SITES.portail,
   showEmail = true,
   showLanguageToggle = true,
   currentLang = 'fr',
-  onLanguageChange,
   className = '',
   currentKey,
   fiches = [],
 }) => {
   const fr = currentLang === 'fr';
-  // Bouton FR/EN : page équivalente dans l'autre langue (même table que les hreflang),
-  // à défaut l'accueil de cette langue.
-  const autreLangue = pageEquivalente(usePathname(), fr ? 'en' : 'fr', fiches);
   const libelleDivisions = fr ? 'Nos divisions' : 'Our divisions';
 
   const badge = (division: Division, grand = false) => {
@@ -103,25 +85,7 @@ export const UtilityBar: React.FC<UtilityBarProps> = ({
               hello@xp-nova.com
             </a>
           )}
-          {showLanguageToggle && (
-            onLanguageChange ? (
-              <button
-                onClick={() => onLanguageChange(fr ? 'en' : 'fr')}
-                className="rounded border border-white/50 px-2 py-0.5 text-xs font-bold text-white hover:border-[#E9C25A] hover:text-[#E9C25A]"
-                aria-label={fr ? 'EN — version anglaise' : 'FR — French version'}
-              >
-                {fr ? 'EN' : 'FR'}
-              </button>
-            ) : (
-              <Link
-                href={autreLangue}
-                className="rounded border border-white/50 px-2 py-0.5 text-xs font-bold text-white no-underline hover:border-[#E9C25A] hover:text-[#E9C25A]"
-                aria-label={fr ? 'EN — version anglaise' : 'FR — French version'}
-              >
-                {fr ? 'EN' : 'FR'}
-              </Link>
-            )
-          )}
+          {showLanguageToggle && <LanguageToggle currentLang={currentLang} fiches={fiches} />}
         </div>
       </div>
     </div>
