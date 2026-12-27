@@ -34,6 +34,8 @@ jobs:
         run: npm run verifier:groupe
       - name: Validate WhatsApp safeguards
         run: npm run verifier:whatsapp
+      - name: Validate GA4 safeguards
+        run: npm run verifier:analytics
       - name: Validate RT-TECH JSON structure
         run: node -e 'const fs=require("fs"); for (const f of ["src/content/rt-tech.fr.json","src/content/rt-tech.en.json"]) { const d=JSON.parse(fs.readFileSync(f,"utf8")); const n=d.domaines.reduce((s,x)=>s+x.sousFonctions.length,0); if(d.domaines.length!==8||n!==50) throw new Error(f+" must contain 8 domains and 50 subfunctions"); }'
       - name: Build production application
