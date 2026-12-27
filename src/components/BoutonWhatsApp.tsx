@@ -4,15 +4,11 @@ import { usePathname } from 'next/navigation';
 import type { MouseEvent } from 'react';
 import { lienWhatsapp, MESSAGES } from '@/lib/whatsapp-public';
 
-// Bouton flottant WhatsApp, présent sur toutes les pages (volet 1, 21/10/2026 ; repris de site-technologie-xpnova).
-// Masqué sur /contact, qui porte déjà son propre bouton. Sans `lang`, la langue suit le
-// chemin (/en/…). Au clic, le message pré-rédigé cite le titre de la page d'où écrit le visiteur.
-
+// Lien du bandeau groupe, en français et en anglais.
 export default function BoutonWhatsApp({ lang }: { lang?: 'fr' | 'en' }) {
   const chemin = usePathname() ?? '/';
   const langue: 'fr' | 'en' = lang ?? (/^\/en(\/|$)/.test(chemin) ? 'en' : 'fr');
   const t = MESSAGES[langue];
-  if (/\/contact\/?$/.test(chemin)) return null;
 
   const citerLaPage = (e: MouseEvent<HTMLAnchorElement>) => {
     const titre = document.title.split('—')[0].trim();
@@ -26,11 +22,11 @@ export default function BoutonWhatsApp({ lang }: { lang?: 'fr' | 'en' }) {
       target="_blank"
       rel="noopener noreferrer"
       aria-label={t.aria}
-      className="fixed bottom-5 right-5 z-50 flex items-center gap-2 rounded-full bg-[#0B6B4F] px-4 py-3 text-sm font-semibold text-white shadow-lg hover:bg-[#075E54] focus:outline-none focus:ring-2 focus:ring-[#D4A017] print:hidden"
+      className="inline-flex shrink-0 items-center justify-center gap-1.5 rounded-full bg-[#0B6B4F] px-2 min-h-8 sm:px-3 text-xs font-bold text-white no-underline whitespace-nowrap hover:bg-[#075E54] hover:no-underline focus-visible:outline-2 focus-visible:outline-white print:hidden"
     >
       <IconeWhatsApp />
-      <span className="hidden sm:inline">{t.bouton}</span>
-      <span className="sm:hidden">{t.boutonCourt}</span>
+      <span className="hidden xl:inline">{t.bouton}</span>
+      <span className="hidden sm:inline xl:hidden">{t.boutonCourt}</span>
     </a>
   );
 }

@@ -1,4 +1,3 @@
-import BoutonWhatsApp from '@/components/BoutonWhatsApp';
 import type { Metadata } from "next";
 import { UtilityBar } from "@/components/shared/UtilityBar";
 import { DivisionBadge } from "@/components/shared/DivisionBadge";
@@ -98,7 +97,6 @@ export default function EnglishRootLayout({
         </div>
         <DivisionBadge divisionName="TECHNOLOGY" lang="en" parentUrl={`${URL_SITES.portail}/en`} />
         <main className="flex-1">{children}</main>
-        <BoutonWhatsApp lang="en" />
         <Footer lang="en" />
         {/* Mesure d'audience GA4 (EN) : inactive sans NEXT_PUBLIC_GA_MEASUREMENT_ID, hors production. */}
         <Analytics />

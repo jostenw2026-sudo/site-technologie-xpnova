@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { pageEquivalente, type Paire } from '@/lib/pages-miroir';
 import { URL_SITES } from "@/lib/sites";
+import BoutonWhatsApp from "@/components/BoutonWhatsApp";
 import { BoutonProjet } from "@/components/BoutonProjet";
 
 export interface Division {
@@ -78,14 +79,14 @@ export const UtilityBar: React.FC<UtilityBarProps> = ({
 
   return (
     <div className={`bg-[#0D1F5C] text-white text-[13px] ${className}`}>
-      <div className="max-w-6xl mx-auto flex items-center gap-2 min-h-10 px-3 max-[359px]:flex-wrap max-[359px]:py-1 min-[640px]:gap-3 min-[640px]:px-6">
+      <div className="max-w-6xl mx-auto flex items-center gap-2 min-h-10 px-3 max-[439px]:flex-wrap max-[439px]:py-1 min-[640px]:gap-3 min-[640px]:px-6">
         <a href={siteUrl} className="shrink-0 rounded px-1 py-0.5 font-extrabold min-[640px]:px-2 tracking-wide text-white no-underline hover:no-underline" aria-label={fr ? 'XP-NOVA — site principal' : 'XP-NOVA — main website'}>
           XP-NOVA
         </a>
         <nav className="flex items-center gap-2" aria-label={fr ? 'Sites des divisions' : 'Division websites'}>
-          <span className="hidden md:inline font-semibold">{libelleDivisions}</span>
-          <span className="hidden md:flex flex-wrap items-center gap-1.5">{divisions.map((d) => badge(d))}</span>
-          <details className="relative md:hidden">
+          <span className="hidden lg:inline font-semibold">{libelleDivisions}</span>
+          <span className="hidden lg:flex flex-wrap items-center gap-1.5">{divisions.map((d) => badge(d))}</span>
+          <details className="relative lg:hidden">
             <summary className="flex min-h-10 cursor-pointer list-none items-center gap-1 whitespace-nowrap font-bold [&::-webkit-details-marker]:hidden">
               {libelleDivisions} <span aria-hidden>▾</span>
             </summary>
@@ -94,7 +95,8 @@ export const UtilityBar: React.FC<UtilityBarProps> = ({
             </div>
           </details>
         </nav>
-        <div className="ml-auto flex items-center gap-2 min-[640px]:gap-4">
+        <div className="ml-auto flex items-center gap-2 min-[640px]:gap-3">
+          <BoutonWhatsApp lang={fr ? "fr" : "en"} />
           <BoutonProjet en={!fr} division={currentKey} />
           {showEmail && (
             <a href="mailto:hello@xp-nova.com" className="hidden text-white/90 hover:text-white xl:inline font-medium no-underline">
