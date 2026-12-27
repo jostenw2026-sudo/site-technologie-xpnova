@@ -1,3 +1,5 @@
+'use client';
+
 import type { MouseEvent } from 'react';
 import { lienWhatsapp, MESSAGES } from '@/lib/whatsapp-public';
 
