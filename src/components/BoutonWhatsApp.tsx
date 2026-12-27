@@ -1,14 +1,11 @@
 'use client';
 
-import { usePathname } from 'next/navigation';
 import type { MouseEvent } from 'react';
 import { lienWhatsapp, MESSAGES } from '@/lib/whatsapp-public';
 
-// Lien du bandeau groupe, en français et en anglais.
-export default function BoutonWhatsApp({ lang }: { lang?: 'fr' | 'en' }) {
-  const chemin = usePathname() ?? '/';
-  const langue: 'fr' | 'en' = lang ?? (/^\/en(\/|$)/.test(chemin) ? 'en' : 'fr');
-  const t = MESSAGES[langue];
+// Le layout fournit la langue : aucun hook de navigation n'est nécessaire ici.
+export default function BoutonWhatsApp({ lang = 'fr' }: { lang?: 'fr' | 'en' }) {
+  const t = MESSAGES[lang];
 
   const citerLaPage = (e: MouseEvent<HTMLAnchorElement>) => {
     const titre = document.title.split('—')[0].trim();
