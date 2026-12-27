@@ -46,8 +46,12 @@ const DATE_REVISION = "2026-10-25";
 
 // Révision éditoriale ciblée du catalogue de services (FR/EN), le 23/12/2026.
 const DATE_REVISION_PAGES: Record<string, string> = {
-  "/services": "2026-12-23",
-  "/en/services": "2026-12-23",
+  "/": "2026-12-25",
+  "/en": "2026-12-25",
+  "/domaines": "2026-12-25",
+  "/en/domaines": "2026-12-25",
+  "/services": "2026-12-25",
+  "/en/services": "2026-12-25",
 };
 
 export default function sitemap(): MetadataRoute.Sitemap {
