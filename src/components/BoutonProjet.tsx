@@ -1,17 +1,11 @@
 import { URL_SITES } from "@/lib/sites";
 
-/**
- * « Soumettre mon projet » — bouton permanent de la barre du groupe (décision du DG du 16/12/2026), à la
- * place d'AGROBOUSSOLE, comme sur AGROVITA : pastille or, visible à toutes les largeurs.
- * Il mène au guichet AGROVITA, qui encaisse les frais d'ouverture de dossier pour toutes les divisions
- * (décision D7 du 15/12/2026) : `/commander/FOD-01?division=<code>` — la commande porte la division.
- * Libellés repris de `CTA_PRINCIPAL.court` d'AGROVITA (lib/strategie.ts).
- */
+// La prise de contact reste gratuite, indépendamment de la division.
 export const LIBELLE_PROJET = { fr: "Soumettre mon projet", en: "Submit my project" } as const;
 
 export function lienProjet(en: boolean, division?: string): string {
-  const base = `${URL_SITES.agrovita}${en ? "/en" : ""}/commander/FOD-01`;
-  return division ? `${base}?division=${encodeURIComponent(division)}` : base;
+  const params = new URLSearchParams({ origine: "technologie", division: division || "technologie", langue: en ? "en" : "fr" });
+  return URL_SITES.portail.replace(/\/$/, "") + "/soumettre?" + params;
 }
 
 export function BoutonProjet({ en = false, division }: { en?: boolean; division?: string }) {
