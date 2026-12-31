@@ -223,8 +223,8 @@ export function SchemaCycle({ lang = 'fr' }: { lang?: L }) {
 export function SchemaDemande({ lang = 'fr' }: { lang?: L }) {
   const t =
     lang === 'en'
-      ? { titre: 'From your request to the quote', s: [['1. Your request', 'Form or WhatsApp', 'free, no commitment'], ['2. First reply', 'within 48 working hours', 'an engineer frames the need'], ['3. File opening', 'quote in FCFA', 'then the mission starts']] }
-      : { titre: 'De votre demande au devis', s: [['1. Votre demande', 'Formulaire ou WhatsApp', 'gratuite, sans engagement'], ['2. Premier retour', 'sous 48 h ouvrées', 'un ingénieur cadre le besoin'], ['3. Ouverture du dossier', 'devis en FCFA', 'puis la mission démarre']] };
+      ? { titre: 'From your request to the quote', s: [['1. Your request', 'Form or WhatsApp', 'free, no commitment'], ['2. First reply', 'within 48 working hours', 'an engineer frames the need'], ['3. Optional FOA', 'review the quote', 'accept before paying']] }
+      : { titre: 'De votre demande au devis', s: [['1. Votre demande', 'Formulaire ou WhatsApp', 'gratuite, sans engagement'], ['2. Premier retour', 'sous 48 h ouvrées', 'un ingénieur cadre le besoin'], ['3. FOA facultatifs', 'vérifier le devis', 'accepter avant de régler']] };
   return (
     <svg viewBox="0 0 760 132" role="img" aria-label={t.titre} className="w-full h-auto">
       <Fleche id="dem-arrow" />

@@ -14,6 +14,7 @@ const ROUTES = [
     "/cycle-de-vie",
     "/domaines",
     "/faq",
+    "/conditions-foa",
     "/carrieres",
     // "/references" et "/en/references" : hors sitemap tant qu'elles sont vides (noindex).
     "/referentiel",
@@ -25,6 +26,7 @@ const ROUTES = [
     "/en/cycle-de-vie",
     "/en/domaines",
     "/en/faq",
+    "/en/conditions-foa",
     "/en/carrieres",
     "/en/referentiel",
     "/en/filieres",

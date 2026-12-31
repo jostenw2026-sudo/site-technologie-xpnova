@@ -1,3 +1,4 @@
+import { FOA } from "@/content/foa";
 import { FAQ } from '@/content/faq';
 import { INTROS } from '@/content/intros';
 import IntroPage from '@/components/IntroPage';
@@ -30,6 +31,9 @@ export default function PageFaq({ lang }: { lang: 'fr' | 'en' }) {
         <div className="max-w-6xl mx-auto">
           <h1 className="text-4xl font-bold text-[#0D1F5C] mb-6">{t.titre}</h1>
           <p className="text-lg text-[#5A6072] max-w-3xl">{t.lead}</p>
+          <a href={lang === "en" ? "/en/conditions-foa" : "/conditions-foa"} className="my-4 inline-block font-semibold text-[#0D1F5C] underline underline-offset-4">
+            {FOA[lang].lien}
+          </a>
           <div className="mt-8 flex flex-wrap gap-2">
             {themes.map((th) => (
               <a key={th.theme} href={`#${ancre(th.theme)}`} className="px-3 py-1.5 text-sm rounded border border-[#E2E5EC] text-[#0D1F5C] hover:border-[#D4A017]">

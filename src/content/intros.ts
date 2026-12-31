@@ -48,7 +48,7 @@ export const INTROS: Record<'fr' | 'en', Record<CleIntro, Intro>> = {
       points: [
         'Chaque service a un code TS-01 à TS-10, des livrables nommés et une durée indicative.',
         "Un service se combine avec une sous-fonction du référentiel : « T2.2·TS-04 » = dimensionnement d'un pompage.",
-        "Le devis n'est établi qu'après ouverture du dossier, en FCFA, sur la base du besoin réellement cadré.",
+        "Le devis de mission en FCFA dépend du besoin précisé avec vous. Il est distinct des frais d’ouverture administrative (FOA).",
       ],
     },
     referentiel: {
@@ -140,7 +140,7 @@ export const INTROS: Record<'fr' | 'en', Record<CleIntro, Intro>> = {
       points: [
         'Each service has a code TS-01 to TS-10, named deliverables and an indicative duration.',
         'A service combines with a reference sub-function: "T2.2·TS-04" = sizing of a pumping system.',
-        'The quote is issued only after the file is opened, in FCFA, based on the need as actually framed.',
+        'We quote in FCFA for the agreed scope of work. This quote is separate from the administrative file opening fee (FOA).',
       ],
     },
     referentiel: {

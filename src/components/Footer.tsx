@@ -251,12 +251,15 @@ export default function Footer({ lang = 'fr' }: FooterProps) {
             {site.legal.capital} · CNPS : {site.legal.cnps} · RCCM : {site.legal.rccm} · NIU :{" "}
             {site.legal.niu}
           </p>
-          <p className="flex shrink-0 gap-5">
+          <p className="flex flex-wrap gap-x-5 gap-y-2">
             <Link href={`${URL_SITES.portail}/mentions-legales`} className="text-white/50 hover:text-[#D4A017] no-underline">
               {t.legal}
             </Link>
             <Link href={`${URL_SITES.portail}/confidentialite`} className="text-white/50 hover:text-[#D4A017] no-underline">
               {t.privacy}
+            </Link>
+            <Link href={lang === "en" ? "/en/conditions-foa" : "/conditions-foa"} className="text-white/80 hover:text-[#D4A017] no-underline">
+              {lang === "en" ? "FOA terms of sale" : "Conditions de vente FOA"}
             </Link>
           </p>
         </div>

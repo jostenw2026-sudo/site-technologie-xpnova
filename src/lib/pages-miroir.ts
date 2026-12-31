@@ -17,6 +17,7 @@ export const PAGES_MIROIR = [
   "/cycle-de-vie",
   "/domaines",
   "/faq",
+  "/conditions-foa",
   "/blog",
   "/carrieres",
   "/references",

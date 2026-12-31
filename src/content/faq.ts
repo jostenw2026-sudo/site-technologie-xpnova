@@ -1,6 +1,9 @@
+import { FOA, questionsFoa } from "./foa";
+import { LIBELLE_PROJET, lienProjet } from "@/components/BoutonProjet";
+
 // FAQ de la division TECHNOLOGIE (décision DG du 21/10/2026). Réponses alignées sur la
 // doctrine « ingénierie seule », le référentiel RT-TECH v1.0 et les conditions publiées
-// sur AGROVITA (dépôt gratuit, premier retour sous 48 h, devis après ouverture du dossier).
+// sur AGROVITA (dépôt gratuit, premier retour sous 48 h, FOA facultatifs et devis de mission distinct).
 
 export interface QuestionFaq {
   q: string;
@@ -46,9 +49,10 @@ export const FAQ: Record<'fr' | 'en', ThemeFaq[]> = {
       questions: [
         {
           q: 'Combien coûte une première demande ?',
-          r: "Rien. Le dépôt d'une demande est gratuit et sans engagement. Vous recevez un premier retour sous 48 h ouvrées. Le devis de mission, en FCFA, n'est établi qu'après ouverture officielle du dossier, une fois le besoin cadré.",
-          lien: { label: 'Déposer une demande', href: '/contact' },
+          r: FOA.fr.intro + " Vous recevez un premier retour sous 48 h ouvrées. Le devis de la mission technique est établi séparément en FCFA, une fois le besoin précisé.",
+          lien: { label: LIBELLE_PROJET.fr, href: lienProjet(false) },
         },
+        ...questionsFoa("fr"),
         {
           q: 'Combien de temps dure une mission ?',
           r: "Chaque service porte une durée indicative publiée : de 2 à 5 jours pour une assistance à la réception, de 10 à 20 jours pour une architecture technique. Une chaîne complète, de l'analyse du besoin au cahier des charges, se situe le plus souvent entre quatre et huit semaines selon la disponibilité des données de site.",
@@ -165,9 +169,10 @@ export const FAQ: Record<'fr' | 'en', ThemeFaq[]> = {
       questions: [
         {
           q: 'What does a first request cost?',
-          r: 'Nothing. Submitting a request is free and without commitment. You receive a first reply within 48 working hours. The mission quote, in FCFA, is issued only after the file is officially opened, once the need is framed.',
-          lien: { label: 'Submit a request', href: '/en/contact' },
+          r: FOA.en.intro + " We reply within 48 working hours. We quote separately in FCFA for the technical assignment once the scope is clear.",
+          lien: { label: LIBELLE_PROJET.en, href: lienProjet(true) },
         },
+        ...questionsFoa("en"),
         {
           q: 'How long does a mission take?',
           r: 'Each service carries a published indicative duration: 2 to 5 days for acceptance support, 10 to 20 days for a technical architecture. A full chain, from needs analysis to specifications, most often takes four to eight weeks depending on the availability of site data.',
